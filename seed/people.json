@@ -1,0 +1,848 @@
+{
+ "deepak-agarwal": {
+  "name": "Deepak Agarwal",
+  "team": "Deepak Agarwal Architecture",
+  "role": "DL",
+  "active": true,
+  "exp": "33",
+  "members": [
+   {
+    "n": "Mehul Bazwaria",
+    "r": "DC",
+    "e": "11",
+    "a": true,
+    "i": "deepak-agarwal.mehul-bazwaria"
+   },
+   {
+    "n": "Dipti Ranjana",
+    "r": "DC",
+    "e": "22",
+    "a": true,
+    "i": "deepak-agarwal.dipti-ranjana"
+   },
+   {
+    "n": "Vijay Mohan",
+    "r": "DC",
+    "e": "11",
+    "a": true,
+    "i": "deepak-agarwal.vijay-mohan"
+   },
+   {
+    "n": "Abhishek Sharma",
+    "r": "DP",
+    "e": "5",
+    "a": true,
+    "i": "deepak-agarwal.abhishek-sharma"
+   },
+   {
+    "n": "Antara Munshi",
+    "r": "DP",
+    "e": "1",
+    "a": true,
+    "i": "deepak-agarwal.antara-munshi"
+   },
+   {
+    "n": "Rohan Sarathe",
+    "r": "DP",
+    "e": "1",
+    "a": true,
+    "i": "deepak-agarwal.rohan-sarathe"
+   },
+   {
+    "n": "Ekansh Sood",
+    "r": "DP",
+    "e": "F",
+    "a": true,
+    "i": "deepak-agarwal.ekansh-sood"
+   },
+   {
+    "n": "Piyush Khushwaha",
+    "r": "DP",
+    "e": "F",
+    "a": true,
+    "i": "deepak-agarwal.piyush-khushwaha"
+   }
+  ],
+  "dept": "Architecture"
+ },
+ "harish-mehta": {
+  "name": "Harish Mehta",
+  "team": "Harish Mehta Architecture",
+  "role": "DL",
+  "active": true,
+  "exp": "38",
+  "members": [
+   {
+    "n": "Sanjeev Verma",
+    "r": "DP",
+    "e": "15",
+    "a": true,
+    "i": "harish-mehta.sanjeev-verma"
+   },
+   {
+    "n": "Mahaveer Baghel",
+    "r": "DP",
+    "e": "8",
+    "a": true,
+    "i": "harish-mehta.mahaveer-baghel"
+   },
+   {
+    "n": "Shreya Mishra",
+    "r": "DP",
+    "e": "6",
+    "a": true,
+    "i": "harish-mehta.shreya-mishra"
+   },
+   {
+    "n": "Fozia",
+    "r": "DP",
+    "e": "F",
+    "a": true,
+    "i": "harish-mehta.fozia"
+   }
+  ],
+  "dept": "Architecture"
+ },
+ "amit-arya": {
+  "name": "Amit Arya",
+  "team": "Amit Arya Architecture",
+  "role": "DL",
+  "active": true,
+  "exp": "34",
+  "members": [
+   {
+    "n": "Mamta Shami",
+    "r": "DC",
+    "e": "24",
+    "a": true,
+    "i": "amit-arya.mamta-shami"
+   },
+   {
+    "n": "Ajay Kardam",
+    "r": "DC",
+    "e": "13",
+    "a": true,
+    "i": "amit-arya.ajay-kardam"
+   },
+   {
+    "n": "Meghna Pal",
+    "r": "DC",
+    "e": "3",
+    "a": true,
+    "i": "amit-arya.meghna-pal"
+   },
+   {
+    "n": "Nikhil Sahu",
+    "r": "DC",
+    "e": "3",
+    "a": true,
+    "i": "amit-arya.nikhil-sahu"
+   },
+   {
+    "n": "Akash Bisht",
+    "r": "DP",
+    "e": "8",
+    "a": true,
+    "i": "amit-arya.akash-bisht"
+   },
+   {
+    "n": "Lajjaram",
+    "r": "DP",
+    "e": "22",
+    "a": true,
+    "i": "amit-arya.lajjaram"
+   },
+   {
+    "n": "Anil Kumar",
+    "r": "DP",
+    "e": "28",
+    "a": true,
+    "i": "amit-arya.anil-kumar"
+   },
+   {
+    "n": "Mukesh Dixit",
+    "r": "DP",
+    "e": "33",
+    "a": true,
+    "i": "amit-arya.mukesh-dixit"
+   }
+  ],
+  "dept": "Architecture"
+ },
+ "niti-garg": {
+  "name": "Niti Garg",
+  "team": "Niti Garg Interiors",
+  "role": "DL",
+  "active": true,
+  "exp": "32",
+  "members": [
+   {
+    "n": "Sraboni Chanda Patra",
+    "r": "DC",
+    "e": "19",
+    "a": true,
+    "i": "niti-garg.sraboni-chanda-patra"
+   },
+   {
+    "n": "Chetna Adhikari",
+    "r": "DC",
+    "e": "7",
+    "a": true,
+    "i": "niti-garg.chetna-adhikari"
+   },
+   {
+    "n": "Avinash Prasad Verma",
+    "r": "DP",
+    "e": "15",
+    "a": true,
+    "i": "niti-garg.avinash-prasad-verma"
+   },
+   {
+    "n": "Soumya Bhardwaj",
+    "r": "DP",
+    "e": "1",
+    "a": true,
+    "i": "niti-garg.soumya-bhardwaj"
+   },
+   {
+    "n": "Ashmita Dutta",
+    "r": "DP",
+    "e": "F",
+    "a": true,
+    "i": "niti-garg.ashmita-dutta"
+   },
+   {
+    "n": "Shweta Chamoli",
+    "r": "DP",
+    "e": "9",
+    "a": true,
+    "i": "niti-garg.shweta-chamoli"
+   },
+   {
+    "n": "Tanya Rawat",
+    "r": "DP",
+    "e": "2",
+    "a": true,
+    "i": "niti-garg.tanya-rawat"
+   },
+   {
+    "n": "Rajesh Kumar",
+    "r": "DP",
+    "e": "14",
+    "a": true,
+    "i": "niti-garg.rajesh-kumar"
+   }
+  ],
+  "dept": "Interiors"
+ },
+ "naresh-sharma": {
+  "name": "Naresh Sharma",
+  "team": "Naresh Sharma Architecture",
+  "role": "DL",
+  "active": true,
+  "exp": "35",
+  "members": [
+   {
+    "n": "Subodh Kumar",
+    "r": "DC",
+    "e": "23",
+    "a": true,
+    "i": "naresh-sharma.subodh-kumar"
+   },
+   {
+    "n": "Deepak Bainiwal",
+    "r": "DC",
+    "e": "13",
+    "a": true,
+    "i": "naresh-sharma.deepak-bainiwal"
+   },
+   {
+    "n": "Mrudula Ketan Panat",
+    "r": "DC",
+    "e": "24",
+    "a": true,
+    "i": "naresh-sharma.mrudula-ketan-panat"
+   },
+   {
+    "n": "Neeraj Pal",
+    "r": "DC",
+    "e": "15",
+    "a": true,
+    "i": "naresh-sharma.neeraj-pal"
+   },
+   {
+    "n": "Billu Sharma",
+    "r": "DP",
+    "e": "13",
+    "a": true,
+    "i": "naresh-sharma.billu-sharma"
+   },
+   {
+    "n": "Toshani Srivastava",
+    "r": "DP",
+    "e": "2",
+    "a": true,
+    "i": "naresh-sharma.toshani-srivastava"
+   },
+   {
+    "n": "Mahaveer Singh Bisht",
+    "r": "DP",
+    "e": "15",
+    "a": true,
+    "i": "naresh-sharma.mahaveer-singh-bisht"
+   },
+   {
+    "n": "Omik Agrawal",
+    "r": "DP",
+    "e": "1",
+    "a": true,
+    "i": "naresh-sharma.omik-agrawal"
+   },
+   {
+    "n": "Ayra Badaruddin",
+    "r": "DP",
+    "e": "2",
+    "a": true,
+    "i": "naresh-sharma.ayra-badaruddin"
+   },
+   {
+    "n": "Tuhin Chakraborty",
+    "r": "DP",
+    "e": "1",
+    "a": true,
+    "i": "naresh-sharma.tuhin-chakraborty"
+   }
+  ],
+  "dept": "Architecture"
+ },
+ "devavrat-singh-tomar": {
+  "name": "Devavrat Singh Tomar",
+  "team": "Devavrat Singh Tomar Architecture",
+  "role": "DL",
+  "active": true,
+  "exp": "21",
+  "members": [
+   {
+    "n": "Sufyan Ahmad",
+    "r": "DC",
+    "e": "10",
+    "a": true,
+    "i": "devavrat-singh-tomar.sufyan-ahmad"
+   },
+   {
+    "n": "Monika",
+    "r": "DP",
+    "e": "9",
+    "a": true,
+    "i": "devavrat-singh-tomar.monika"
+   },
+   {
+    "n": "Shubham Negi",
+    "r": "DP",
+    "e": "3",
+    "a": true,
+    "i": "devavrat-singh-tomar.shubham-negi"
+   },
+   {
+    "n": "Priyanka Kalita",
+    "r": "DP",
+    "e": "2",
+    "a": true,
+    "i": "devavrat-singh-tomar.priyanka-kalita"
+   },
+   {
+    "n": "Nenio Chalai",
+    "r": "DP",
+    "e": "1",
+    "a": true,
+    "i": "devavrat-singh-tomar.nenio-chalai"
+   },
+   {
+    "n": "Niharika Jain",
+    "r": "DP",
+    "e": "2",
+    "a": true,
+    "i": "devavrat-singh-tomar.niharika-jain"
+   },
+   {
+    "n": "Dikshant Nemi",
+    "r": "DP",
+    "e": "F",
+    "a": true,
+    "i": "devavrat-singh-tomar.dikshant-nemi"
+   },
+   {
+    "n": "Pritha Ghosh",
+    "r": "DP",
+    "e": "F",
+    "a": true,
+    "i": "devavrat-singh-tomar.pritha-ghosh"
+   },
+   {
+    "n": "Dorothy Phukan",
+    "r": "DP",
+    "e": "F",
+    "a": true,
+    "i": "devavrat-singh-tomar.dorothy-phukan"
+   }
+  ],
+  "dept": "Architecture"
+ },
+ "pratik-r-khot": {
+  "name": "Pratik R. Khot",
+  "team": "Pratik R. Khot Architecture",
+  "role": "DL",
+  "active": true,
+  "exp": null,
+  "members": [
+   {
+    "n": "Anil Baskati",
+    "r": "DC",
+    "e": "17",
+    "a": true,
+    "i": "pratik-r-khot.anil-baskati"
+   },
+   {
+    "n": "Vijay Kumar",
+    "r": "DP",
+    "e": "11",
+    "a": true,
+    "i": "pratik-r-khot.vijay-kumar"
+   },
+   {
+    "n": "Sunder Lal",
+    "r": "DP",
+    "e": "24",
+    "a": true,
+    "i": "pratik-r-khot.sunder-lal"
+   }
+  ],
+  "dept": "Architecture"
+ },
+ "paritosh-khare": {
+  "name": "Paritosh Khare",
+  "team": "Paritosh Khare Architecture",
+  "role": "DL",
+  "active": true,
+  "exp": "24",
+  "members": [
+   {
+    "n": "Neetu Bhargava",
+    "r": "DP",
+    "e": "Research",
+    "a": true,
+    "i": "paritosh-khare.neetu-bhargava"
+   }
+  ],
+  "dept": "Architecture"
+ },
+ "debomalyo-biswas": {
+  "name": "Debomalyo Biswas",
+  "team": "Debomalyo Biswas Architecture",
+  "role": "DL",
+  "active": true,
+  "exp": "24",
+  "members": [
+   {
+    "n": "Aditya Raj",
+    "r": "DC",
+    "e": "5",
+    "a": true,
+    "i": "debomalyo-biswas.aditya-raj"
+   },
+   {
+    "n": "Anju Madwal",
+    "r": "DC",
+    "e": "27",
+    "a": true,
+    "i": "debomalyo-biswas.anju-madwal"
+   },
+   {
+    "n": "Arpita Kar",
+    "r": "DP",
+    "e": "1",
+    "a": true,
+    "i": "debomalyo-biswas.arpita-kar"
+   },
+   {
+    "n": "Rachita Sahoo",
+    "r": "DP",
+    "e": "F",
+    "a": true,
+    "i": "debomalyo-biswas.rachita-sahoo"
+   }
+  ],
+  "dept": "Architecture"
+ },
+ "sonia-jain": {
+  "name": "Sonia Jain",
+  "team": "Sonia Jain Architecture",
+  "role": "DL",
+  "active": true,
+  "exp": null,
+  "members": [
+   {
+    "n": "Swarnabha Mandal",
+    "r": "DC",
+    "e": null,
+    "a": true,
+    "i": "sonia-jain.swarnabha-mandal"
+   },
+   {
+    "n": "Karuna Yadav",
+    "r": "DP",
+    "e": "19",
+    "a": true,
+    "i": "sonia-jain.karuna-yadav"
+   }
+  ],
+  "dept": "Architecture"
+ },
+ "cp-tripathi": {
+  "name": "C P Tripathi",
+  "team": "C P Tripathi Structure",
+  "role": "DL",
+  "active": true,
+  "exp": "41",
+  "members": [
+   {
+    "n": "Fuzail Ahmad",
+    "r": "DC",
+    "e": "30",
+    "a": true,
+    "i": "cp-tripathi.fuzail-ahmad"
+   },
+   {
+    "n": "Sneha Tyagi",
+    "r": "DC",
+    "e": "8",
+    "a": true,
+    "i": "cp-tripathi.sneha-tyagi"
+   },
+   {
+    "n": "Devender Rawat",
+    "r": "DC",
+    "e": "32",
+    "a": true,
+    "i": "cp-tripathi.devender-rawat"
+   },
+   {
+    "n": "Arun Kumar",
+    "r": "DC",
+    "e": "12",
+    "a": true,
+    "i": "cp-tripathi.arun-kumar"
+   },
+   {
+    "n": "Mema Taring",
+    "r": "DP",
+    "e": "5",
+    "a": true,
+    "i": "cp-tripathi.mema-taring"
+   },
+   {
+    "n": "Surendra Bisht",
+    "r": "DP",
+    "e": "14",
+    "a": true,
+    "i": "cp-tripathi.surendra-bisht"
+   },
+   {
+    "n": "Narendra Juyal",
+    "r": "DP",
+    "e": "37",
+    "a": true,
+    "i": "cp-tripathi.narendra-juyal"
+   },
+   {
+    "n": "Rajesh Kumar",
+    "r": "DP",
+    "e": "42",
+    "a": true,
+    "i": "cp-tripathi.rajesh-kumar"
+   },
+   {
+    "n": "Shivam Singh",
+    "r": "DP",
+    "e": "7",
+    "a": true,
+    "i": "cp-tripathi.shivam-singh"
+   },
+   {
+    "n": "Rakesh Bhatia",
+    "r": "DP",
+    "e": "5",
+    "a": true,
+    "i": "cp-tripathi.rakesh-bhatia"
+   },
+   {
+    "n": "Subhash Sharma",
+    "r": "DP",
+    "e": "37",
+    "a": true,
+    "i": "cp-tripathi.subhash-sharma"
+   },
+   {
+    "n": "Ratan Rawat",
+    "r": "DP",
+    "e": "28",
+    "a": true,
+    "i": "cp-tripathi.ratan-rawat"
+   },
+   {
+    "n": "Parvinder Negi",
+    "r": "DP",
+    "e": "21",
+    "a": true,
+    "i": "cp-tripathi.parvinder-negi"
+   },
+   {
+    "n": "Vanita Jain",
+    "r": "DP",
+    "e": "30",
+    "a": true,
+    "i": "cp-tripathi.vanita-jain"
+   },
+   {
+    "n": "Bimla",
+    "r": "DP",
+    "e": "22",
+    "a": true,
+    "i": "cp-tripathi.bimla"
+   },
+   {
+    "n": "Mayank",
+    "r": "DP",
+    "e": "5",
+    "a": true,
+    "i": "cp-tripathi.mayank"
+   },
+   {
+    "n": "Sunil",
+    "r": "DP",
+    "e": "4",
+    "a": true,
+    "i": "cp-tripathi.sunil"
+   }
+  ],
+  "dept": "Structure"
+ },
+ "manoj-tewari": {
+  "name": "Manoj Tewari",
+  "team": "Manoj Tewari Electrical",
+  "role": "DL",
+  "active": true,
+  "exp": "15",
+  "members": [
+   {
+    "n": "S K Mahapatra",
+    "r": "DC",
+    "e": "36",
+    "a": true,
+    "i": "manoj-tewari.s-k-mahapatra"
+   },
+   {
+    "n": "Ajay Kumar Yadav",
+    "r": "DC",
+    "e": "8",
+    "a": true,
+    "i": "manoj-tewari.ajay-kumar-yadav"
+   },
+   {
+    "n": "Gaurav Saini",
+    "r": "DP",
+    "e": "4",
+    "a": true,
+    "i": "manoj-tewari.gaurav-saini"
+   },
+   {
+    "n": "Sudhir Senapati",
+    "r": "DP",
+    "e": "24",
+    "a": true,
+    "i": "manoj-tewari.sudhir-senapati"
+   },
+   {
+    "n": "Ujjwal Kumar",
+    "r": "DP",
+    "e": "3",
+    "a": true,
+    "i": "manoj-tewari.ujjwal-kumar"
+   },
+   {
+    "n": "Gurpreet Singh",
+    "r": "DP",
+    "e": "6",
+    "a": true,
+    "i": "manoj-tewari.gurpreet-singh"
+   },
+   {
+    "n": "Lovepreet",
+    "r": "DP",
+    "e": "2",
+    "a": true,
+    "i": "manoj-tewari.lovepreet"
+   },
+   {
+    "n": "Anil Rajput",
+    "r": "DP",
+    "e": null,
+    "a": true,
+    "i": "manoj-tewari.anil-rajput"
+   }
+  ],
+  "dept": "Electrical"
+ },
+ "yashveer-singh": {
+  "name": "Yashveer Singh",
+  "team": "Yashveer Singh Mechanical (Plumbing & Fire)",
+  "role": "DL",
+  "active": true,
+  "exp": "21",
+  "members": [
+   {
+    "n": "Yashpal Virdi",
+    "r": "DC",
+    "e": "37",
+    "a": true,
+    "i": "yashveer-singh.yashpal-virdi"
+   },
+   {
+    "n": "Shivam Mani Tripathi",
+    "r": "DC",
+    "e": "6",
+    "a": true,
+    "i": "yashveer-singh.shivam-mani-tripathi"
+   },
+   {
+    "n": "Bijinder Bisht",
+    "r": "DP",
+    "e": "31",
+    "a": true,
+    "i": "yashveer-singh.bijinder-bisht"
+   },
+   {
+    "n": "Raj Kumar Giri",
+    "r": "DP",
+    "e": "11",
+    "a": true,
+    "i": "yashveer-singh.raj-kumar-giri"
+   },
+   {
+    "n": "Narendra Negi",
+    "r": "DP",
+    "e": "38",
+    "a": true,
+    "i": "yashveer-singh.narendra-negi"
+   },
+   {
+    "n": "Sandeep Rawat",
+    "r": "DP",
+    "e": "16",
+    "a": true,
+    "i": "yashveer-singh.sandeep-rawat"
+   }
+  ],
+  "dept": "Mechanical (Plumbing & Fire)"
+ },
+ "bps-chadha": {
+  "name": "BPS Chadha",
+  "team": "BPS Chadha HVAC",
+  "role": "DL",
+  "active": true,
+  "exp": "53",
+  "members": [
+   {
+    "n": "Mohd. Saharyar",
+    "r": "DC",
+    "e": "7",
+    "a": true,
+    "i": "bps-chadha.mohd-saharyar"
+   },
+   {
+    "n": "Vinay Saini",
+    "r": "DC",
+    "e": "26",
+    "a": true,
+    "i": "bps-chadha.vinay-saini"
+   },
+   {
+    "n": "Nadeem Ahmad",
+    "r": "DP",
+    "e": "13",
+    "a": true,
+    "i": "bps-chadha.nadeem-ahmad"
+   },
+   {
+    "n": "Daood Ali Khan",
+    "r": "DP",
+    "e": "10",
+    "a": true,
+    "i": "bps-chadha.daood-ali-khan"
+   },
+   {
+    "n": "Md. Shadab Alam",
+    "r": "DP",
+    "e": "3",
+    "a": true,
+    "i": "bps-chadha.md-shadab-alam"
+   },
+   {
+    "n": "Tasarrukh Khan",
+    "r": "DP",
+    "e": "7",
+    "a": true,
+    "i": "bps-chadha.tasarrukh-khan"
+   }
+  ],
+  "dept": "HVAC"
+ },
+ "kapil-brahmi": {
+  "name": "Kapil Brahmi",
+  "team": "Kapil Brahmi Estimation",
+  "role": "DL",
+  "active": true,
+  "exp": null,
+  "members": [
+   {
+    "n": "Anuj Sharma",
+    "r": "DC",
+    "e": "13",
+    "a": true,
+    "i": "kapil-brahmi.anuj-sharma"
+   },
+   {
+    "n": "Abhishek Tomar",
+    "r": "DP",
+    "e": "6",
+    "a": true,
+    "i": "kapil-brahmi.abhishek-tomar"
+   }
+  ],
+  "dept": "Estimation"
+ },
+ "kd-mishra": {
+  "name": "K D Mishra",
+  "team": "K D Mishra Estimation",
+  "role": "DL",
+  "active": true,
+  "exp": null,
+  "members": [
+   {
+    "n": "Arvind Yadav",
+    "r": "DC",
+    "e": null,
+    "a": true,
+    "i": "kd-mishra.arvind-yadav"
+   },
+   {
+    "n": "Sonu Kumar",
+    "r": "DP",
+    "e": "5",
+    "a": true,
+    "i": "kd-mishra.sonu-kumar"
+   }
+  ],
+  "dept": "Estimation"
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "cpka-performance-hub",
+  "version": "2.0.0",
+  "private": true,
+  "description": "CPKA half-yearly evaluation and feedback forms (Cloudflare Workers + D1)",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.45.0" }
+}
